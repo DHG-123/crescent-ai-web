@@ -13,9 +13,9 @@ export class HomeComponent implements OnInit, OnDestroy {
   // Background Slideshow for Hero Section (Changes every 3 seconds)
   currentSlideIndex = 0;
   slides = [
-    '/assets/hero-slide-1.jpg',
-    '/assets/hero-slide-2.jpg',
-    '/assets/hero-slide-3.jpg'
+    'assets/hero-slide-1.jpg',
+    'assets/hero-slide-2.jpg',
+    'assets/hero-slide-3.jpg'
   ];
   private slideInterval: any;
 
