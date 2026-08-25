@@ -101,7 +101,7 @@
   height: 28px;
 }
 .drawer-logo-img {
-  height: 72px;
+  height: 64px;
   width: auto;
   object-fit: contain;
 }
@@ -109,11 +109,12 @@
   position: fixed;
   top: 0;
   right: -100%;
-  width: 320px;
+  width: 85vw;
+  max-width: 320px;
   height: 100vh;
   background: #FFFFFF;
   z-index: 1001;
-  padding: 2rem;
+  padding: 1.75rem 1.5rem;
   box-shadow: -10px 0 40px rgba(0,0,0,0.15);
   display: flex;
   flex-direction: column;
@@ -175,5 +176,19 @@
   }
   .brand-logo-img {
     height: 64px;
+  }
+}
+@media (max-width: 576px) {
+  .navbar-inner {
+    height: 78px;
+  }
+  .navbar.scrolled .navbar-inner {
+    height: 66px;
+  }
+  .brand-logo-img {
+    height: 56px;
+  }
+  .navbar.scrolled .brand-logo-img {
+    height: 48px;
   }
 }

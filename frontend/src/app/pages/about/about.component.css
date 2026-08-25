@@ -4,6 +4,12 @@
   gap: 4rem;
   align-items: start;
 }
+.about-section-heading {
+  font-size: 2rem;
+  color: #0A1128;
+  margin-bottom: 1.25rem;
+  word-wrap: break-word;
+}
 .about-pillar-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -87,5 +93,12 @@
   border-radius: 9999px;
 }
 @media (max-width: 992px) {
-  .about-hero-grid { grid-template-columns: 1fr; }
+  .about-hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .about-section-heading { font-size: 1.65rem; }
+}
+@media (max-width: 640px) {
+  .about-pillar-grid { grid-template-columns: 1fr; }
+  .corporate-badge-card { padding: 1.5rem 1.25rem; }
+  .badge-logo-img { height: 60px; }
+  .about-section-heading { font-size: 1.45rem; }
 }

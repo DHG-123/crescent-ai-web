@@ -129,8 +129,15 @@
   font-weight: 800;
 }
 @media (max-width: 992px) {
-  .solutions-perspective-box, .solutions-grid-list { grid-template-columns: 1fr; flex-direction: column; }
+  .solutions-perspective-box { flex-direction: column; gap: 1.25rem; padding: 1.5rem; }
+  .solutions-grid-list { grid-template-columns: 1fr; gap: 1.5rem; }
   .persp-divider { width: 100%; height: 1px; }
   .flow-pills { flex-direction: column; }
-  .flow-next { transform: rotate(90deg); }
+  .flow-pill { width: 100%; max-width: 280px; }
+  .flow-next { transform: rotate(90deg); margin: 0.25rem 0; }
+  .visual-flow-section { padding: 2.5rem 1.25rem; border-radius: 14px; }
+  .visual-flow-section h2 { font-size: 1.75rem; }
+}
+@media (max-width: 576px) {
+  .solution-item-card { padding: 1.5rem 1.25rem; }
 }
