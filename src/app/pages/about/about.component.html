@@ -1,0 +1,58 @@
+<section class="section" style="padding-top: 6.5rem;">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">About Our Organization</div>
+      <h1 class="section-title">Crescent Intelligent Systems Pvt. Ltd.</h1>
+      <p class="section-subtitle">A technology-focused branch of <strong>Crescent Technosofts</strong>, dedicated to advancing Artificial Intelligence, intelligent systems, software development, and automation.</p>
+    </div>
+
+    <div class="about-hero-grid">
+      <div class="about-text-panel">
+        <h2 style="font-size: 2rem; color: #0A1128; margin-bottom: 1.25rem;">Engineering Intelligent Solutions for Modern Enterprise Challenges</h2>
+        <p style="font-size: 1.05rem; color: #475569; margin-bottom: 1.25rem;">
+          At <strong>Crescent Intelligent Systems</strong>, we specialize in building intelligent, AI-powered and technology-driven solutions for modern businesses. We combine high-performance software engineering with advanced data insights to optimize operational workflows.
+        </p>
+        <p style="font-size: 1rem; color: #64748B; margin-bottom: 2rem;">
+          As part of <strong>Crescent Technosofts</strong>, our mission is to empower organizations with reliable, scalable, and intelligent digital systems that translate complex technical capabilities into practical enterprise value.
+        </p>
+
+        <div class="about-pillar-grid">
+          <div class="pillar-card" *ngFor="let p of pillars">
+            <div class="pillar-card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="p.iconPath" />
+              </svg>
+            </div>
+            <h4>{{ p.title }}</h4>
+            <p>{{ p.desc }}</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-graphic-panel">
+        <div class="corporate-badge-card">
+          <div class="badge-header">
+            <div class="logo-white-wrapper">
+              <img src="/assets/crescent-logo.png" alt="Crescent Logo" class="badge-logo-img" />
+            </div>
+          </div>
+          <div class="badge-body">
+            <h3>A Division of Crescent Technosofts</h3>
+            <p>Focused on AI, Intelligent Systems, Software Solutions, Automation, and Data Analytics.</p>
+            <div class="tech-chip-flex">
+              <span class="tech-chip">Artificial Intelligence</span>
+              <span class="tech-chip">Automation</span>
+              <span class="tech-chip">Software</span>
+              <span class="tech-chip">Data Analytics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-banner" style="margin-top: 5rem; text-align: center;">
+      <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Ready to explore intelligent technology solutions?</h3>
+      <a routerLink="/contact" class="btn btn-primary">Connect With Our Team</a>
+    </div>
+  </div>
+</section>

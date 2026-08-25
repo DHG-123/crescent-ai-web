@@ -1,0 +1,323 @@
+<!-- 1. Hero Section with Full-Bleed Background Slideshow (Changes every 3s) -->
+<section class="hero-section">
+  <!-- Full-bleed background images layer -->
+  <div class="hero-bg-slides">
+    <div 
+      *ngFor="let slide of slides; let i = index" 
+      class="hero-bg-slide" 
+      [class.active]="currentSlideIndex === i"
+      [style.background-image]="'url(' + slide + ')'">
+    </div>
+  </div>
+
+  <!-- Professional Dark/Light Gradient Overlay for High Readability -->
+  <div class="hero-overlay"></div>
+
+  <!-- Foreground Content Container -->
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Technology Branch of Crescent Technosofts
+      </div>
+      <h1 class="hero-headline">
+        Intelligent Technology.<br />
+        <span class="highlight-gradient">Smarter Solutions.</span>
+      </h1>
+      <p class="hero-subtext">
+        Crescent Intelligent Systems develops intelligent, AI-powered and technology-driven solutions for modern businesses. We transform complex operational challenges into scalable digital assets.
+      </p>
+      <div class="hero-ctas">
+        <a routerLink="/solutions" class="btn btn-primary">Explore Our Solutions</a>
+        <a routerLink="/contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+
+      <!-- Slide Indicators -->
+      <div class="hero-slide-indicators">
+        <button 
+          *ngFor="let slide of slides; let i = index" 
+          class="indicator-dot" 
+          [class.active]="currentSlideIndex === i"
+          (click)="setSlide(i)"
+          [attr.aria-label]="'Go to background slide ' + (i + 1)">
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating Corporate Feature Badges -->
+    <div class="hero-visual-wrapper">
+      <div class="hero-feature-card">
+        <div class="feature-card-header">
+          <div class="feature-pulse"></div>
+          <span>Active Innovation Hub</span>
+        </div>
+        <h3>AI & Software Engineering</h3>
+        <p>Enterprise data processing, predictive algorithms, and scalable web platforms.</p>
+        
+        <div class="feature-tags-flex">
+          <span class="f-tag">Artificial Intelligence</span>
+          <span class="f-tag">Automation</span>
+          <span class="f-tag">Data Analytics</span>
+        </div>
+      </div>
+
+      <!-- Floating Live Tech Stat Badges -->
+      <div class="floating-stat-card top-right">
+        <div class="stat-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <div class="stat-info">
+          <h5>Intelligent Automation</h5>
+          <p>Process Optimization</p>
+        </div>
+      </div>
+
+      <div class="floating-stat-card bottom-left">
+        <div class="stat-icon cyan-bg">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+          </svg>
+        </div>
+        <div class="stat-info">
+          <h5>Data Analytics</h5>
+          <p>Decision Insights</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. About Section (Redesigned Corporate Profile Layout) -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-content">
+        <div class="section-tag">Corporate Profile</div>
+        <h3>Pioneering Intelligent Technology for Enterprise Growth</h3>
+        <p style="font-size: 1.05rem; color: #334155; margin-bottom: 1.25rem; line-height: 1.65;">
+          <strong>Crescent Intelligent Systems Pvt. Ltd.</strong> operates as a technology and intelligent-systems branch of <strong>Crescent Technosofts</strong>. We specialize in Artificial Intelligence, intelligent systems, software solutions, automation, and data-driven technologies.
+        </p>
+        <p style="font-size: 0.975rem; color: #64748B; margin-bottom: 2rem; line-height: 1.6;">
+          Our focal areas encompass practical AI implementation, enterprise software engineering, operational automation, data analytics, web platforms, and digital transformation solutions.
+        </p>
+        
+        <div class="about-highlight-box">
+          <div class="highlight-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+            </svg>
+          </div>
+          <div>
+            <h4>A Division of Crescent Technosofts</h4>
+            <p>Delivering technology solutions engineered for scalability, security, and measurable operational value.</p>
+          </div>
+        </div>
+
+        <div class="about-pillars">
+          <div class="pillar-item" *ngFor="let pillar of focusPillars">
+            <div class="pillar-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <div class="pillar-text">
+              <h5>{{ pillar.title }}</h5>
+              <p>{{ pillar.desc }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Photography & Corporate Badge Container -->
+      <div class="about-visual">
+        <div class="about-team-card">
+          <div class="about-photo-container">
+            <img src="/assets/about-corporate-team.jpg" alt="Crescent Intelligent Systems Technology Team" class="about-team-photo" />
+            <div class="photo-overlay-gradient"></div>
+            
+            <!-- Corporate Floating Badge inside Image -->
+            <div class="photo-floating-badge top-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span>Crescent Technosofts Branch</span>
+            </div>
+
+            <div class="photo-floating-badge bottom-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              <span>Enterprise Intelligent Systems</span>
+            </div>
+          </div>
+
+          <div class="about-card-footer">
+            <div class="footer-info-text">
+              <h5>Engineering Technology Solutions</h5>
+              <p>Developing intelligent applications and data systems for modern enterprises.</p>
+            </div>
+            <a routerLink="/about" class="about-learn-link">
+              <span>Learn More</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Services Section -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Core Offerings</div>
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Services communicate <strong>what the company provides</strong> across intelligent systems, software development, data analytics, and cloud engineering.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let s of services">
+        <div class="service-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="s.iconPath" />
+          </svg>
+        </div>
+        <h3 class="service-title">{{ s.title }}</h3>
+        <p class="service-description">{{ s.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Solutions Section -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Problem-Solving Impact</div>
+      <h2 class="section-title">Business Solutions</h2>
+      <p class="section-subtitle">Solutions communicate <strong>how the technology can solve business problems</strong> by addressing specific enterprise challenges.</p>
+    </div>
+
+    <div class="solutions-comparison">
+      <div class="comp-item">
+        <h4>Services</h4>
+        <p>What the company provides</p>
+      </div>
+      <div class="comp-divider"></div>
+      <div class="comp-item">
+        <h4>Solutions</h4>
+        <p>How technology solves business problems</p>
+      </div>
+    </div>
+
+    <div class="solutions-grid">
+      <div class="solution-card" *ngFor="let sol of solutions">
+        <span class="solution-badge">{{ sol.category }}</span>
+        <h3 class="solution-title">{{ sol.title }}</h3>
+        <p class="solution-desc">{{ sol.desc }}</p>
+      </div>
+    </div>
+
+    <!-- Solution Equation Visual -->
+    <div class="solution-equation-box">
+      <h3>Technical Excellence Framework</h3>
+      <p style="color: #E0F2FE; max-width: 620px; margin: 0.5rem auto 0 auto;">Integrating fundamental technological capabilities into business-ready solutions.</p>
+
+      <div class="equation-flex">
+        <div class="eq-chip">AI</div>
+        <div class="eq-operator">+</div>
+        <div class="eq-chip">Data</div>
+        <div class="eq-operator">+</div>
+        <div class="eq-chip">Software</div>
+        <div class="eq-operator">+</div>
+        <div class="eq-chip">Automation</div>
+        <div class="eq-operator">→</div>
+        <div class="eq-result">Intelligent Solutions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Industries We Serve (Homepage Section Only) -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Target Domains</div>
+      <h2 class="section-title">Industries We Serve</h2>
+      <p class="section-subtitle">Industry sectors where Crescent's intelligent technologies and modern software solutions can potentially be applied.</p>
+    </div>
+
+    <div class="industries-grid">
+      <div class="industry-card" *ngFor="let ind of industries">
+        <div class="industry-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="ind.iconPath" />
+          </svg>
+        </div>
+        <h3 class="industry-name">{{ ind.name }}</h3>
+        <p class="industry-tagline">{{ ind.tagline }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Why Choose Us -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Strengths</div>
+      <h2 class="section-title">Why Choose Crescent Intelligent Systems?</h2>
+      <p class="section-subtitle">We combine modern intelligent technologies with client-focused development to build scalable, practical solutions.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card" *ngFor="let item of whyHighlights; let i = index">
+        <div class="why-num">0{{ i + 1 }}</div>
+        <h3 class="why-title">{{ item.title }}</h3>
+        <p class="why-desc">{{ item.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Innovation / Technology Section -->
+<section class="section section-blue">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Technology Approach</div>
+      <h2 class="section-title">Innovation & Technology Workflow</h2>
+      <p class="section-subtitle">A clear corporate visual flow transforming enterprise data inputs into strategic business value.</p>
+    </div>
+
+    <div class="tech-flow-container">
+      <ng-container *ngFor="let step of techFlow; let last = last">
+        <div class="flow-step">
+          <div class="flow-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="step.iconPath" />
+            </svg>
+          </div>
+          <h4 class="flow-title">{{ step.title }}</h4>
+          <p class="flow-desc">{{ step.desc }}</p>
+        </div>
+        <div class="flow-arrow" *ngIf="!last">→</div>
+      </ng-container>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Final Call to Action -->
+<section class="section">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Let's Build Intelligent Solutions Together.</h2>
+      <p>Have an idea or business challenge? Let's explore how intelligent technology can help elevate your enterprise operations.</p>
+      <a routerLink="/contact" class="btn btn-cyan" style="font-size: 1.05rem; padding: 1rem 2.25rem;">Get in Touch</a>
+    </div>
+  </div>
+</section>

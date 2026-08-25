@@ -1,0 +1,78 @@
+<section class="section" style="padding-top: 6.5rem;">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Problem-Solving Technology Frameworks</div>
+      <h1 class="section-title">Technology Solutions</h1>
+      <p class="section-subtitle">We design targeted technology solutions that address concrete business challenges,
+        drive operational efficiency, and accelerate digital transformation.</p>
+    </div>
+
+    <div class="solutions-perspective-box">
+      <div class="persp-col">
+        <h3>Services = What We Provide</h3>
+        <p>High-level engineering skills, software development, data analytics, and cloud deployment capabilities.</p>
+      </div>
+      <div class="persp-divider"></div>
+      <div class="persp-col">
+        <h3>Solutions = How We Solve Problems</h3>
+        <p>Applying technology frameworks directly to reduce costs, automate manual effort, and improve decision speed.
+        </p>
+      </div>
+    </div>
+
+    <div class="solutions-grid-list">
+      <div class="solution-item-card" *ngFor="let sol of solutionCategories">
+        <div class="sol-badge">{{ sol.badge }}</div>
+        <h3>{{ sol.title }}</h3>
+        <p class="sol-problem"><strong>Business Challenge:</strong> {{ sol.problem }}</p>
+        <p class="sol-solution"><strong>Our Technology Approach:</strong> {{ sol.approach }}</p>
+      </div>
+    </div>
+
+    <!-- Visually Strong Workflow Diagram -->
+    <div class="visual-flow-section">
+      <h2>The Solution Impact Workflow</h2>
+      <p style="color: #94A3B8; max-width: 600px; margin: 0 auto 2.5rem auto;">Connecting enterprise inputs with
+        measurable economic returns.</p>
+
+      <div class="flow-pills">
+        <div class="flow-pill">
+          <span class="step-num">01</span>
+          <h4>Data</h4>
+          <p>Capture & Structuring</p>
+        </div>
+        <div class="flow-next">→</div>
+        <div class="flow-pill">
+          <span class="step-num">02</span>
+          <h4>Intelligence</h4>
+          <p>AI Algorithms & Analysis</p>
+        </div>
+        <div class="flow-next">→</div>
+        <div class="flow-pill">
+          <span class="step-num">03</span>
+          <h4>Automation</h4>
+          <p>Streamlined Execution</p>
+        </div>
+        <div class="flow-next">→</div>
+        <div class="flow-pill">
+          <span class="step-num">04</span>
+          <h4>Solutions</h4>
+          <p>Integrated Systems</p>
+        </div>
+        <div class="flow-next">→</div>
+        <div class="flow-pill highlighted">
+          <span class="step-num">05</span>
+          <h4>Business Value</h4>
+          <p>ROI & Productivity</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-box" style="margin-top: 5rem; text-align: center;">
+      <h2 style="font-size: 2.2rem; margin-bottom: 1rem;">Have a specific business challenge?</h2>
+      <p style="color: #475569; font-size: 1.1rem; margin-bottom: 2rem;">Explore how custom technology solutions can
+        streamline your enterprise operations.</p>
+      <a routerLink="/contact" class="btn btn-primary">Schedule a Consultation</a>
+    </div>
+  </div>
+</section>

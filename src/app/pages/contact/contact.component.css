@@ -1,0 +1,128 @@
+.contact-section {
+  padding-top: 6.5rem;
+  padding-bottom: 6rem;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: start;
+}
+.contact-info-panel h3 {
+  font-size: 2rem;
+  color: #0F172A;
+  margin-bottom: 1rem;
+}
+.contact-info-panel p {
+  font-size: 1.05rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+.info-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-bottom: 2.25rem;
+}
+.info-card-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 1.15rem 1.35rem;
+}
+.info-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: #F0F7FF;
+  color: #1E40AF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid #BFDBFE;
+}
+.info-details h5 {
+  font-size: 0.825rem;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.2rem;
+}
+.info-details p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin-bottom: 0;
+}
+.social-flex {
+  display: flex;
+  gap: 0.75rem;
+}
+.social-btn {
+  padding: 0.4rem 0.9rem;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #334155;
+  font-weight: 600;
+}
+.contact-form-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+.form-group {
+  margin-bottom: 1.35rem;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.15rem;
+}
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin-bottom: 0.4rem;
+}
+.form-control {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 0.925rem;
+  border-radius: 6px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #0F172A;
+  transition: all 0.2s ease;
+}
+.form-control:focus {
+  outline: none;
+  border-color: #1E40AF;
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.12);
+}
+textarea.form-control {
+  resize: vertical;
+  min-height: 120px;
+}
+.form-success-message {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  color: #166534;
+  padding: 1.15rem;
+  border-radius: 6px;
+  margin-top: 1.25rem;
+  text-align: center;
+  font-weight: 600;
+}
+@media (max-width: 992px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}

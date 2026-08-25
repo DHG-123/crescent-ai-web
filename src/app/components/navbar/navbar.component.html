@@ -1,0 +1,50 @@
+<header class="navbar" [class.scrolled]="isScrolled">
+  <div class="container navbar-inner">
+    <!-- Exact User Provided Brand Logo PNG -->
+    <a routerLink="/" class="brand-logo-container" aria-label="Crescent Intelligent Systems Home">
+      <img src="/assets/crescent-logo.png" alt="Crescent Intelligent Systems Logo" class="brand-logo-img" />
+    </a>
+
+    <!-- Desktop Navigation Items -->
+    <ul class="nav-menu">
+      <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link">Home</a></li>
+      <li><a routerLink="/about" routerLinkActive="active" class="nav-link">About</a></li>
+      <li><a routerLink="/services" routerLinkActive="active" class="nav-link">Services</a></li>
+      <li><a routerLink="/solutions" routerLinkActive="active" class="nav-link">Solutions</a></li>
+      <li><a routerLink="/contact" routerLinkActive="active" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Action CTA -->
+    <div class="nav-actions">
+      <a routerLink="/contact" class="btn btn-primary nav-cta">Get in Touch</a>
+      <button class="hamburger-btn" (click)="toggleDrawer()" aria-label="Toggle navigation drawer">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-drawer" [class.active]="isDrawerOpen">
+  <div class="drawer-header">
+    <img src="/assets/crescent-logo.png" alt="Crescent Logo" class="drawer-logo-img" />
+    <button class="close-drawer-btn" (click)="closeDrawer()" aria-label="Close drawer">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+  <ul class="mobile-nav-menu">
+    <li><a routerLink="/" (click)="closeDrawer()" class="mobile-nav-link">Home</a></li>
+    <li><a routerLink="/about" (click)="closeDrawer()" class="mobile-nav-link">About</a></li>
+    <li><a routerLink="/services" (click)="closeDrawer()" class="mobile-nav-link">Services</a></li>
+    <li><a routerLink="/solutions" (click)="closeDrawer()" class="mobile-nav-link">Solutions</a></li>
+    <li><a routerLink="/contact" (click)="closeDrawer()" class="mobile-nav-link">Contact</a></li>
+  </ul>
+  <div style="margin-top: auto; padding-top: 2rem;">
+    <a routerLink="/contact" (click)="closeDrawer()" class="btn btn-primary" style="width: 100%; text-align: center;">Get in Touch</a>
+  </div>
+</div>
+<div class="mobile-backdrop" [class.active]="isDrawerOpen" (click)="closeDrawer()"></div>

@@ -1,0 +1,91 @@
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: start;
+}
+.about-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+.pillar-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+.pillar-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #F0F7FF;
+  color: #1E40AF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border: 1px solid #BFDBFE;
+}
+.pillar-card h4 {
+  font-size: 1.05rem;
+  color: #0F172A;
+  margin-bottom: 0.35rem;
+}
+.pillar-card p {
+  font-size: 0.875rem;
+  color: #64748B;
+}
+.corporate-badge-card {
+  background: linear-gradient(135deg, #1E40AF 0%, #1E3A8A 100%);
+  border-radius: 16px;
+  padding: 2.5rem;
+  color: #FFFFFF;
+  box-shadow: 0 15px 35px rgba(30, 64, 175, 0.18);
+}
+.badge-header {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.logo-white-wrapper {
+  display: inline-block;
+  background: #FFFFFF;
+  padding: 0.85rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+.badge-logo-img {
+  height: 80px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+.badge-body h3 {
+  font-size: 1.35rem;
+  color: #FFFFFF;
+  margin-bottom: 0.85rem;
+}
+.badge-body p {
+  color: #E0F2FE;
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+}
+.tech-chip-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.tech-chip {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+}
+@media (max-width: 992px) {
+  .about-hero-grid { grid-template-columns: 1fr; }
+}
