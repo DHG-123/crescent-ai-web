@@ -1,0 +1,42 @@
+<section class="section" style="padding-top: 6.5rem;">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Core Technical Capabilities</div>
+      <h1 class="section-title">Our Technology Services</h1>
+      <p class="section-subtitle">We provide high-performance engineering, software development, AI integration, and data architecture to empower modern organizations.</p>
+    </div>
+
+    <div class="services-detail-grid">
+      <div class="service-detail-card" *ngFor="let s of servicesList">
+        <div class="service-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="s.iconPath" />
+          </svg>
+        </div>
+
+        <div class="service-content-box">
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.description }}</p>
+
+          <ul class="feature-bullets">
+            <li *ngFor="let feat of s.features">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>{{ feat }}</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- High-Contrast CTA Banner -->
+    <div class="cta-box" style="margin-top: 5rem; text-align: center;">
+      <h2 style="font-size: 2.2rem; color: #FFFFFF; margin-bottom: 1rem;">Need a customized service approach?</h2>
+      <p style="color: #E0F2FE; font-size: 1.15rem; margin-bottom: 2rem; max-width: 680px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+        Our technology specialists will help design an engineering roadmap for your organization.
+      </p>
+      <a routerLink="/contact" class="btn btn-cyan" style="font-size: 1.05rem; padding: 0.9rem 2.25rem;">Schedule a Discussion</a>
+    </div>
+  </div>
+</section>
