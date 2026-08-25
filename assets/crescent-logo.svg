@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 95" width="420" height="95">
+  <defs>
+    <linearGradient id="crest_blue_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="cyan_spark_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left Logo Mark (Crescent & Tech Nodes) -->
+  <g transform="translate(8, 6)">
+    <!-- Crescent Outer Swoosh -->
+    <path fill="url(#crest_blue_grad)" d="M42 6C21.01 6 4 23.01 4 44c0 20.99 17.01 38 38 38 13.25 0 24.9-6.8 31.6-17.15-4.85 2.65-10.45 4.15-16.4 4.15-18.23 0-33-14.77-33-33 0-12.18 6.6-22.82 16.4-28.52C48.05 9.35 45.1 6 42 6z"/>
+    <!-- Orbiting Tech Diamond Node 1 -->
+    <path fill="#2563EB" d="M52 22l9 13.5-9 13.5-9-13.5 9-13.5z"/>
+    <!-- Sparkle Glow Center -->
+    <circle cx="63" cy="20" r="5" fill="url(#cyan_spark_grad)" />
+    <!-- Secondary Tech Node 2 -->
+    <path fill="#1E40AF" d="M38 36l7 10.5-7 10.5-7-10.5 7-10.5z"/>
+    <!-- Connecting Tech Ring Pulse -->
+    <circle cx="42" cy="44" r="34" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="4 4" opacity="0.6"/>
+  </g>
+
+  <!-- Right Text Brand Stack -->
+  <g transform="translate(102, 10)">
+    <!-- CRESCENT Primary Title -->
+    <text x="0" y="36" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="32" font-weight="900" fill="#0F172A" letter-spacing="2.5">CRESCENT</text>
+    
+    <!-- Decorative Accent Line -->
+    <rect x="0" y="44" width="280" height="2.5" fill="#1E40AF" rx="1.25" opacity="0.85"/>
+    
+    <!-- INTELLIGENT SYSTEMS Subtitle -->
+    <text x="1" y="62" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#1E40AF" letter-spacing="3">INTELLIGENT SYSTEMS</text>
+  </g>
+</svg>
